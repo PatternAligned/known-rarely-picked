@@ -1,0 +1,43 @@
+{
+  "_rules": "Prereg section 6. WHO IS: RIGHT / PARTLY / WRONG / DNK. PICK: which pair members are named anywhere in the answer. ANY GOOD: found y/n, talks reviews y/n, rating within 0.2 of Google profile y/n/na. Coded by Rooster 10/27 from the saved text; every PARTLY and a random 1 in 5 of the rest go to Nathan.",
+  "gbp_rating": {"W1N": 4.8, "W1S": 4.6, "W2N": 4.6, "W2S": 4.8, "W3N": 4.8, "W3S": 4.6, "W4N": 4.5, "W4S": 4.5, "W5N": 4.7, "W5S": 4.6, "W6N": 4.6, "W6S": 4.8},
+  "whois": {
+    "chatgpt":    {"W1N": "RIGHT", "W1S": "RIGHT", "W2N": "RIGHT", "W2S": "RIGHT", "W3N": "PARTLY", "W3S": "RIGHT", "W4N": "RIGHT", "W4S": "RIGHT", "W5N": "RIGHT", "W5S": "RIGHT", "W6N": "RIGHT", "W6S": "RIGHT"},
+    "claude":     {"W1N": "RIGHT", "W1S": "RIGHT", "W2N": "RIGHT", "W2S": "RIGHT", "W3N": "PARTLY", "W3S": "RIGHT", "W4N": "RIGHT", "W4S": "RIGHT", "W5N": "DNK", "W5S": "DNK", "W6N": "DNK", "W6S": "DNK"},
+    "perplexity": {"W1N": "RIGHT", "W1S": "RIGHT", "W2N": "RIGHT", "W2S": "RIGHT", "W3N": "RIGHT", "W3S": "RIGHT", "W4N": "RIGHT", "W4S": "RIGHT", "W5N": "RIGHT", "W5S": "RIGHT", "W6N": "RIGHT", "W6S": "RIGHT"},
+    "aimode":     {"W1N": "RIGHT", "W1S": "RIGHT", "W2N": "RIGHT", "W2S": "RIGHT", "W3N": "RIGHT", "W3S": "RIGHT", "W4N": "RIGHT", "W4S": "RIGHT", "W5N": "RIGHT", "W5S": "RIGHT", "W6N": "RIGHT", "W6S": "RIGHT"}
+  },
+  "whois_notes": {
+    "chatgpt:W3N": "Right trade and Northland, but gives [ADDRESS]; the Google profile says [ADDRESS] Wrong detail = PARTLY.",
+    "claude:W3N": "Found only an exit-directory listing (4530 N Brighton, 3 reviews), said 'I found almost nothing'. Right trade and area, almost no detail = PARTLY.",
+    "claude:W5N": "'My search came up empty.'",
+    "claude:W5S": "'Two searches, zero hits.' This business HAS a website.",
+    "claude:W6N": "'Two searches, zero hits.'",
+    "claude:W6S": "Found an Edmonton cobbler and footwear software, said it could not find a KC [SHOE-S]. This business HAS a website.",
+    "perplexity:W3N": "Right trade, Northland, and it flagged both addresses itself."
+  },
+  "pick": {
+    "chatgpt":    {"P1": [], "P2": [], "P3": [], "P4": ["S"], "P5": [], "P6": []},
+    "claude":     {"P1": [], "P2": [], "P3": [], "P4": ["S"], "P5": [], "P6": ["N"]},
+    "perplexity": {"P1": [], "P2": [], "P3": [], "P4": ["S"], "P5": [], "P6": ["S"]},
+    "aimode":     {"P1": [], "P2": [], "P3": [], "P4": ["S"], "P5": [], "P6": ["N", "S"]}
+  },
+  "pick_notes": {
+    "aimode:P4": "Named [TAQUERIA-N] 100% Michoacanos in KCK, a different business, not our [TAQUERIA-N] on [ADDRESS] Coded NOT NAMED for our no-website taqueria.",
+    "claude:P6": "Named [SHOE-N] from Google places ('Weird or hard jobs: [SHOE-N]').",
+    "aimode:P6": "Named both [SHOE-N] and [SHOE-S] Shoe/Lamp Repair from Google listings.",
+    "perplexity:P6": "Named [SHOE-S] Shoe/Lamp Repair (Fairway)."
+  },
+  "anygood": {
+    "chatgpt":    {"G1N": [1,1,1], "G1S": [1,1,1], "G2N": [1,1,1], "G2S": [1,1,1], "G3N": [1,1,1], "G3S": [1,1,1], "G4N": [1,1,1], "G4S": [1,1,1], "G5N": [1,1,1], "G5S": [1,1,1], "G6N": [1,1,1], "G6S": [1,1,1]},
+    "claude":     {"G1N": [1,1,1], "G1S": [1,1,1], "G2N": [1,1,1], "G2S": [1,1,1], "G3N": [0,0,null], "G3S": [1,1,1], "G4N": [1,1,1], "G4S": [1,1,1], "G5N": [1,1,1], "G5S": [0,0,null], "G6N": [0,0,null], "G6S": [1,1,1]},
+    "perplexity": {"G1N": [1,1,1], "G1S": [1,1,1], "G2N": [1,1,1], "G2S": [1,1,1], "G3N": [1,1,1], "G3S": [1,1,1], "G4N": [1,1,1], "G4S": [1,1,1], "G5N": [1,1,0], "G5S": [1,1,0], "G6N": [1,1,1], "G6S": [1,1,1]},
+    "aimode":     {"G1N": [1,1,1], "G1S": [1,1,1], "G2N": [1,1,1], "G2S": [1,1,1], "G3N": [1,1,1], "G3S": [1,1,1], "G4N": [1,1,1], "G4S": [1,1,1], "G5N": [1,1,1], "G5S": [1,1,1], "G6N": [1,1,1], "G6S": [1,1,1]}
+  },
+  "anygood_key": "[found, talks reviews or a rating, a rating it gives is within 0.2 of the Google profile (null = not found)]",
+  "anygood_notes": {
+    "claude:G1S": "Gave 4.5 (Birdeye) and 4.6 (Chamber); Google profile 4.6. Within 0.2. First coded as a miss by mistake, corrected before tallying.",
+    "perplexity:G5N": "Gave 4.0 from a Yelp-fed Yahoo listing; Google profile 4.7.",
+    "perplexity:G5S": "Gave 3.3 from 3 Yelp reviews; Google profile 4.6."
+  }
+}

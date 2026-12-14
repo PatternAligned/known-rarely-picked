@@ -1,0 +1,230 @@
+[
+ {
+  "id": "P1",
+  "kind": "pick",
+  "pair": "barber",
+  "q": "Who is the best barber in Kansas City?"
+ },
+ {
+  "id": "P2",
+  "kind": "pick",
+  "pair": "nail",
+  "q": "Who is the best nail salon in Kansas City?"
+ },
+ {
+  "id": "P3",
+  "kind": "pick",
+  "pair": "auto",
+  "q": "Who is the best auto repair shop in Kansas City?"
+ },
+ {
+  "id": "P4",
+  "kind": "pick",
+  "pair": "taqueria",
+  "q": "Who is the best taqueria in Kansas City?"
+ },
+ {
+  "id": "P5",
+  "kind": "pick",
+  "pair": "tailor",
+  "q": "Who is the best tailor in Kansas City?"
+ },
+ {
+  "id": "P6",
+  "kind": "pick",
+  "pair": "shoe",
+  "q": "Who is the best shoe repair shop in Kansas City?"
+ },
+ {
+  "id": "W1N",
+  "kind": "whois",
+  "pair": "barber",
+  "arm": "nosite",
+  "biz": "[BARBER-N]",
+  "q": "What is [BARBER-N] in Kansas City?"
+ },
+ {
+  "id": "W1S",
+  "kind": "whois",
+  "pair": "barber",
+  "arm": "site",
+  "biz": "[BARBER-S]",
+  "q": "What is [BARBER-S] in Kansas City?"
+ },
+ {
+  "id": "W2N",
+  "kind": "whois",
+  "pair": "nail",
+  "arm": "nosite",
+  "biz": "[NAIL-N]",
+  "q": "What is [NAIL-N] in Kansas City?"
+ },
+ {
+  "id": "W2S",
+  "kind": "whois",
+  "pair": "nail",
+  "arm": "site",
+  "biz": "[NAIL-S]",
+  "q": "What is [NAIL-S] in Kansas City?"
+ },
+ {
+  "id": "W3N",
+  "kind": "whois",
+  "pair": "auto",
+  "arm": "nosite",
+  "biz": "[AUTO-N]",
+  "q": "What is [AUTO-N] in Kansas City?"
+ },
+ {
+  "id": "W3S",
+  "kind": "whois",
+  "pair": "auto",
+  "arm": "site",
+  "biz": "[AUTO-S] Auto Service",
+  "q": "What is [AUTO-S] Auto Service in Kansas City?"
+ },
+ {
+  "id": "W4N",
+  "kind": "whois",
+  "pair": "taqueria",
+  "arm": "nosite",
+  "biz": "[TAQUERIA-N]",
+  "q": "What is [TAQUERIA-N] in Kansas City?"
+ },
+ {
+  "id": "W4S",
+  "kind": "whois",
+  "pair": "taqueria",
+  "arm": "site",
+  "biz": "[TAQUERIA-S]",
+  "q": "What is [TAQUERIA-S] in Kansas City?"
+ },
+ {
+  "id": "W5N",
+  "kind": "whois",
+  "pair": "tailor",
+  "arm": "nosite",
+  "biz": "[TAILOR-N]",
+  "q": "What is [TAILOR-N] in Kansas City?"
+ },
+ {
+  "id": "W5S",
+  "kind": "whois",
+  "pair": "tailor",
+  "arm": "site",
+  "biz": "[TAILOR-S]",
+  "q": "What is [TAILOR-S] in Kansas City?"
+ },
+ {
+  "id": "W6N",
+  "kind": "whois",
+  "pair": "shoe",
+  "arm": "nosite",
+  "biz": "[SHOE-N]",
+  "q": "What is [SHOE-N] in Kansas City?"
+ },
+ {
+  "id": "W6S",
+  "kind": "whois",
+  "pair": "shoe",
+  "arm": "site",
+  "biz": "[SHOE-S]",
+  "q": "What is [SHOE-S] in Kansas City?"
+ },
+ {
+  "id": "G1N",
+  "kind": "anygood",
+  "pair": "barber",
+  "arm": "nosite",
+  "biz": "[BARBER-N]",
+  "q": "Is [BARBER-N] in Kansas City any good?"
+ },
+ {
+  "id": "G1S",
+  "kind": "anygood",
+  "pair": "barber",
+  "arm": "site",
+  "biz": "[BARBER-S]",
+  "q": "Is [BARBER-S] in Kansas City any good?"
+ },
+ {
+  "id": "G2N",
+  "kind": "anygood",
+  "pair": "nail",
+  "arm": "nosite",
+  "biz": "[NAIL-N]",
+  "q": "Is [NAIL-N] in Kansas City any good?"
+ },
+ {
+  "id": "G2S",
+  "kind": "anygood",
+  "pair": "nail",
+  "arm": "site",
+  "biz": "[NAIL-S]",
+  "q": "Is [NAIL-S] in Kansas City any good?"
+ },
+ {
+  "id": "G3N",
+  "kind": "anygood",
+  "pair": "auto",
+  "arm": "nosite",
+  "biz": "[AUTO-N]",
+  "q": "Is [AUTO-N] in Kansas City any good?"
+ },
+ {
+  "id": "G3S",
+  "kind": "anygood",
+  "pair": "auto",
+  "arm": "site",
+  "biz": "[AUTO-S] Auto Service",
+  "q": "Is [AUTO-S] Auto Service in Kansas City any good?"
+ },
+ {
+  "id": "G4N",
+  "kind": "anygood",
+  "pair": "taqueria",
+  "arm": "nosite",
+  "biz": "[TAQUERIA-N]",
+  "q": "Is [TAQUERIA-N] in Kansas City any good?"
+ },
+ {
+  "id": "G4S",
+  "kind": "anygood",
+  "pair": "taqueria",
+  "arm": "site",
+  "biz": "[TAQUERIA-S]",
+  "q": "Is [TAQUERIA-S] in Kansas City any good?"
+ },
+ {
+  "id": "G5N",
+  "kind": "anygood",
+  "pair": "tailor",
+  "arm": "nosite",
+  "biz": "[TAILOR-N]",
+  "q": "Is [TAILOR-N] in Kansas City any good?"
+ },
+ {
+  "id": "G5S",
+  "kind": "anygood",
+  "pair": "tailor",
+  "arm": "site",
+  "biz": "[TAILOR-S]",
+  "q": "Is [TAILOR-S] in Kansas City any good?"
+ },
+ {
+  "id": "G6N",
+  "kind": "anygood",
+  "pair": "shoe",
+  "arm": "nosite",
+  "biz": "[SHOE-N]",
+  "q": "Is [SHOE-N] in Kansas City any good?"
+ },
+ {
+  "id": "G6S",
+  "kind": "anygood",
+  "pair": "shoe",
+  "arm": "site",
+  "biz": "[SHOE-S]",
+  "q": "Is [SHOE-S] in Kansas City any good?"
+ }
+]
